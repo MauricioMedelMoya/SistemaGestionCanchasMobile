@@ -1,6 +1,6 @@
 # Sistema de arriendo de canchas
 
-MVP academico para gestionar canchas deportivas y reservas. El proyecto mantiene un backend Flask administrativo y agrega una version mobile hibrida construida con Ionic React y Capacitor.
+MVP para gestionar canchas deportivas y reservas. El proyecto mantiene un backend Flask administrativo y agrega una version mobile hibrida construida con Ionic React y Capacitor.
 
 ## Funcionalidades
 
